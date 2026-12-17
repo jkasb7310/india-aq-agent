@@ -1,0 +1,7 @@
+google-adk>=2.17
+mcp>=2.3
+google-genai>=2.30
+google-cloud-bigquery>=3.25
+duckdb>=1.1
+numpy
+pypdf

@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+data/pdfs/
+data/aq.duckdb

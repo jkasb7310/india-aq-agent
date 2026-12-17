@@ -1,0 +1,22 @@
+{"id": "X01", "type": "doc", "question": "What AQI did CPCB report for Delhi in its 1 November 2025 bulletin?", "answer_kind": "doc", "must_include": ["303"]}
+{"id": "X02", "type": "doc", "question": "According to the CPCB bulletin of 1 November 2025, what was Mumbai's AQI?", "answer_kind": "doc", "must_include": ["49"]}
+{"id": "X03", "type": "doc", "question": "What was Visakhapatnam's AQI in the CPCB bulletin of 1 November 2025?", "answer_kind": "doc", "must_include": ["115"]}
+{"id": "X04", "type": "doc", "question": "Which AQI category did Muzaffarnagar fall into on 1 November 2025?", "answer_kind": "doc", "must_include": ["Very Poor"]}
+{"id": "X05", "type": "doc", "question": "What was the prominent pollutant in Baddi on 1 November 2025?", "answer_kind": "doc", "must_include": ["O3|ozone"]}
+{"id": "X06", "type": "doc", "question": "How many of Bengaluru's monitoring stations reported data for the 1 November 2025 CPCB bulletin?", "answer_kind": "doc", "must_include": ["12/14|12 of 14|12 out of 14|12 of its 14|12 of the 14"]}
+{"id": "X07", "type": "doc", "question": "Why was Kochi missing from the CPCB AQI bulletin of 1 November 2025?", "answer_kind": "doc", "must_include": ["insufficient data"]}
+{"id": "X08", "type": "doc", "question": "What health impact does CPCB list for the Poor AQI category?", "answer_kind": "doc", "must_include": ["prolonged exposure"]}
+{"id": "X09", "type": "doc", "question": "According to CPCB, what are the possible health impacts when AQI is Severe?", "answer_kind": "doc", "must_include": ["healthy people"]}
+{"id": "X10", "type": "doc", "question": "What AQI range does CPCB define as Moderate?", "answer_kind": "doc", "must_include": ["101", "200"]}
+{"id": "X11", "type": "doc", "question": "Between 1 and 26 January 2024, on how many days was Delhi's AQI in the Severe category?", "answer_kind": "doc", "must_include": ["3 days|three days|3 of"]}
+{"id": "X12", "type": "doc", "question": "Between 1 and 26 January 2024, on how many days was Delhi's air quality Very Poor?", "answer_kind": "doc", "must_include": ["22"]}
+{"id": "X13", "type": "doc", "question": "What was Delhi's AQI on 26 January 2025 according to CPCB?", "answer_kind": "doc", "must_include": ["216"]}
+{"id": "X14", "type": "doc", "question": "What was Delhi's AQI on 26 January 2024, as shown in CPCB's Delhi NCR status report of 26 January 2025?", "answer_kind": "doc", "must_include": ["409"]}
+{"id": "X15", "type": "doc", "question": "Which Delhi monitoring station had the highest AQI among the hotspots on 26 January 2025?", "answer_kind": "doc", "must_include": ["Bawana"]}
+{"id": "X16", "type": "doc", "question": "What AQI category did the IITM forecast give for Delhi on 29 January 2025?", "answer_kind": "doc", "must_include": ["Very Poor"]}
+{"id": "X17", "type": "doc", "question": "What was Delhi's 24-hour average PM2.5 on 25 January 2025 according to CPCB?", "answer_kind": "doc", "must_include": ["88"]}
+{"id": "B01", "type": "both", "question": "What was Delhi's average AQI in November 2019, and what health impact does CPCB associate with that AQI category?", "answer_kind": "number", "answer": 327.9, "tolerance": 0.02, "must_include": ["Respiratory illness"]}
+{"id": "B02", "type": "both", "question": "Compare Delhi's AQI in the CPCB bulletin of 1 November 2025 with Delhi's average AQI in November 2019.", "answer_kind": "number", "answer": 327.9, "tolerance": 0.02, "must_include": ["303"]}
+{"id": "B03", "type": "both", "question": "Which city had the highest average AQI in January 2020, and what possible health impacts does CPCB list for that category?", "answer_kind": "number", "answer": 305.1, "tolerance": 0.02, "must_include": ["Delhi", "Respiratory illness"]}
+{"id": "B04", "type": "both", "question": "What was Mumbai's average AQI in November 2019, and what does CPCB say about health in that AQI category?", "answer_kind": "number", "answer": 136.3, "tolerance": 0.02, "must_include": ["asthma"]}
+{"id": "B05", "type": "both", "question": "Was Delhi's average AQI in November 2018 in the same CPCB category as its AQI on 1 November 2025? Give both values.", "answer_kind": "number", "answer": 353.3, "tolerance": 0.02, "must_include": ["303", "Very Poor"]}
