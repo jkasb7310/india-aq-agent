@@ -33,7 +33,8 @@ Numbers must fall within the stated tolerance, names and dates must match, and r
 | Version | Data (32) | Docs (17) | Combined (5) | Overall |
 | --- | --- | --- | --- | --- |
 | v1 baseline | 88% | 71% | 100% | **83% (45/54)** |
-| v2 after fixes | 100% | 100% | not run (daily quota) | **100% of 49 run** |
+| v2 after fixes (DuckDB) | 100% | 100% | not run (daily quota) | **100% of 49 run** |
+| **v2 on BigQuery** | **100%** | **94%** | **100%** | **98% (53/54)**, 100% tool routing, median 4.7 s |
 
 What v1 got wrong and what changed in v2:
 
@@ -44,7 +45,7 @@ What v1 got wrong and what changed in v2:
 | 3 "which date" questions | Correct answers like "November 13" with the year in the question were scored wrong | Scorer accepts month and day when the question fixes the year (eval fix) |
 | Lowest-coverage station | 3 stations tie at 0%, so the gold answer was arbitrary | Replaced with an unambiguous count question (eval fix) |
 
-5 of the 9 fixes changed the agent or its data; 4 corrected the evaluation itself. The v2 run stopped before the 5 combined questions because the free tier allows 500 model requests per day.
+5 of the 9 fixes changed the agent or its data; 4 corrected the evaluation itself. The DuckDB v2 run stopped before the 5 combined questions because the free tier allows 500 model requests per day; the full BigQuery run then scored 53/54. Its one miss was a correct answer ("12 out of Bengaluru's 14 stations") phrased in a way the scorer did not accept.
 
 Full per-question log: `eval/runs/`. Failures with the agent's answers: `eval/results_*.md`.
 
